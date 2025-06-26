@@ -1,9 +1,11 @@
+import React from 'react';
+import HomePage from "./landing_page/home/HomePage";
 
 export default function App() {
   
   return (
     <>
-      <h1>hello world good!!!!!!!!!</h1>
+      <HomePage/>
     </>
   )
 }
