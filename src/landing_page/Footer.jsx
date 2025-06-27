@@ -5,16 +5,17 @@ function Footer() {
   return (
     <footer>
       <div className="container border-top pt-5">
-        <div className="row gy-4 ">
-          <div className="col-lg-3 col-md-6">
+        <div className="row gy-4">
+          <div className="col-lg-3 col-md-6 text-center text-md-start">
             <img
               src="media/images/logo.svg"
               className="img-fluid mb-3"
+              style={{ maxWidth: "160px" }}
               alt="logo"
             />
             <p>&copy;2010 - 2025 , Zerodha Broking Ltd.</p>
             <p>All rights reserved.</p>
-            <div className="d-flex gap-3 social-icons mt-3">
+            <div className="d-flex justify-content-center justify-content-md-start gap-3 social-icons mt-3">
               <i className="fa-brands fa-x-twitter"></i>
               <i className="fa-brands fa-square-facebook"></i>
               <i className="fa-brands fa-linkedin"></i>
@@ -22,139 +23,54 @@ function Footer() {
             </div>
           </div>
 
-          <div className="col-lg-2 col-md-6">
+          <div className="col-lg-2 col-md-6 text-center text-md-start">
             <p className="fw-semibold">Account</p>
-            <a href="#" className="footer-links">
-              Open demat account
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Minor demat account
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              NRI demat account
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Commodity
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Dematerialisation
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Fund transfer
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              MTF
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Referral program
-            </a>
+            <a href="#" className="footer-links">Open demat account</a><br />
+            <a href="#" className="footer-links">Minor demat account</a><br />
+            <a href="#" className="footer-links">NRI demat account</a><br />
+            <a href="#" className="footer-links">Commodity</a><br />
+            <a href="#" className="footer-links">Dematerialisation</a><br />
+            <a href="#" className="footer-links">Fund transfer</a><br />
+            <a href="#" className="footer-links">MTF</a><br />
+            <a href="#" className="footer-links">Referral program</a>
           </div>
 
-          <div className="col-lg-2 col-md-6">
+          <div className="col-lg-2 col-md-6 text-center text-md-start">
             <p className="fw-semibold">Support</p>
-            <a href="#" className="footer-links">
-              Contact us
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Support portal
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              How to file a complaint?
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Status of complaints
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Bulletin
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Circular
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Z-Connect blog
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Downloads
-            </a>
+            <a href="#" className="footer-links">Contact us</a><br />
+            <a href="#" className="footer-links">Support portal</a><br />
+            <a href="#" className="footer-links">How to file a complaint?</a><br />
+            <a href="#" className="footer-links">Status of complaints</a><br />
+            <a href="#" className="footer-links">Bulletin</a><br />
+            <a href="#" className="footer-links">Circular</a><br />
+            <a href="#" className="footer-links">Z-Connect blog</a><br />
+            <a href="#" className="footer-links">Downloads</a>
           </div>
 
-          <div className="col-lg-2 col-md-6">
+          <div className="col-lg-2 col-md-6 text-center text-md-start">
             <p className="fw-semibold">Company</p>
-            <a href="#" className="footer-links">
-              About
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Philosophy
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Press & media
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Careers
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Zerodha Cares (CSR)
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Zerodha.tech
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Open source
-            </a>
+            <a href="#" className="footer-links">About</a><br />
+            <a href="#" className="footer-links">Philosophy</a><br />
+            <a href="#" className="footer-links">Press & media</a><br />
+            <a href="#" className="footer-links">Careers</a><br />
+            <a href="#" className="footer-links">Zerodha Cares (CSR)</a><br />
+            <a href="#" className="footer-links">Zerodha.tech</a><br />
+            <a href="#" className="footer-links">Open source</a>
           </div>
 
-          <div className="col-lg-3 col-md-6">
+          <div className="col-lg-3 col-md-6 text-center text-md-start">
             <p className="fw-semibold">Quick Links</p>
-            <a href="#" className="footer-links">
-              Upcoming IPOs
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Brokerage charges
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Market holidays
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Economic calendar
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Calculators
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Markets
-            </a>
-            <br />
-            <a href="#" className="footer-links">
-              Sectors
-            </a>
+            <a href="#" className="footer-links">Upcoming IPOs</a><br />
+            <a href="#" className="footer-links">Brokerage charges</a><br />
+            <a href="#" className="footer-links">Market holidays</a><br />
+            <a href="#" className="footer-links">Economic calendar</a><br />
+            <a href="#" className="footer-links">Calculators</a><br />
+            <a href="#" className="footer-links">Markets</a><br />
+            <a href="#" className="footer-links">Sectors</a>
           </div>
         </div>
-        <div className="mt-4 text-muted footer-para">
+
+        <div className="mt-4 text-muted footer-para text-center text-md-start">
           <p>
             Zerodha Broking Ltd.: Member of NSE, BSE & MCX - SEBI Registration
             no.: INZ000031633 CDSL/NSDL: Depository services through Zerodha
@@ -177,7 +93,6 @@ function Footer() {
           <p>
             Smart Online Dispute Resolution | Grievances Redressal Mechanism
           </p>
-          <p></p>
           <p>
             Investments in securities market are subject to market risks; read
             all the related documents carefully before investing.
@@ -198,31 +113,17 @@ function Footer() {
             bank account. As a business we don't give stock tips, and have not
             authorized anyone to trade on behalf of others. If you find anyone
             claiming to be part of Zerodha and offering such services, please
-            <a>create a ticket here</a>.
+            <a href="#"> create a ticket here</a>.
           </p>
 
-          <ul className="footer-bottom-links">
-            <li>
-              <a href="#">NSE</a>
-            </li>
-            <li>
-              <a href="#">BSE</a>
-            </li>
-            <li>
-              <a href="#">MCX</a>
-            </li>
-            <li>
-              <a href="#">Terms & conditions</a>
-            </li>
-            <li>
-              <a href="#">Privacy policy</a>
-            </li>
-            <li>
-              <a href="#">Disclosure</a>
-            </li>
-            <li>
-              <a href="#"> Investor charter</a>
-            </li>
+          <ul className="footer-bottom-links list-unstyled d-flex flex-wrap justify-content-center justify-content-md-center gap-3 mt-3">
+            <li><a href="#">NSE</a></li>
+            <li><a href="#">BSE</a></li>
+            <li><a href="#">MCX</a></li>
+            <li><a href="#">Terms & conditions</a></li>
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Disclosure</a></li>
+            <li><a href="#">Investor charter</a></li>
           </ul>
         </div>
       </div>

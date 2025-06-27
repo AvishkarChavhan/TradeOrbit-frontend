@@ -1,0 +1,9 @@
+.logo-img {
+  max-height: 80px;
+  object-fit: contain;
+}
+p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 0;
+}
