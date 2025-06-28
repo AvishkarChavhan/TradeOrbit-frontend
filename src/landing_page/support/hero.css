@@ -1,0 +1,22 @@
+.support{
+    background-color: #4185ca;
+    color: white;
+    
+}
+p>a {
+    color: white;
+}
+p{
+    color: white;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+input{
+    width: 70%;
+    height: 2.5rem;
+    padding: 0.4rem;
+}
+input{
+
+    background-color: #fff;
+}

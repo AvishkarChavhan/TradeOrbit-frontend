@@ -11,8 +11,8 @@ function Navbar() {
 
   return (
     <nav className="navbar navbar-expand-lg bg-light sticky-top border-bottom py-2 w-100 mx-0">
-      <div className="container d-flex align-items-center justify-content-between">
-        {/* Logo */}
+      <div className="container-fluid d-flex align-items-center justify-content-between">
+      
         <Link className="navbar-brand d-flex align-items-center" to="/">
           <img
             src="media/images/logo.svg"
@@ -21,7 +21,7 @@ function Navbar() {
           />
         </Link>
 
-        {/* Toggler for small screens */}
+        
         <button
           className="navbar-toggler"
           type="button"
@@ -39,7 +39,7 @@ function Navbar() {
           )}
         </button>
 
-        {/* Menu links */}
+       
         <div
           className={`collapse navbar-collapse ${menuOpen ? "show" : ""}`}
           id="navbarSupportedContent"
